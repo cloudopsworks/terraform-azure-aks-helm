@@ -1,0 +1,21 @@
+## Stable Terraform release identifier.
+#
+# release_name: "example-release" # (Required)
+#
+# settings: # (Required)
+  # cluster_name: "example-cluster"
+  # namespace: "apps"
+  # create_namespace: false # (Optional)
+  # chart: "application"
+  # chart_repository: "https://charts.example.com" # (Optional); omit for local charts.
+  # chart_version: "1.2.3" # (Optional); pin a version for remote charts.
+  # values_files: [] # (Optional)
+  # values_overrides: {} # (Optional)
+  # image_repository_key: "image.repository" # (Optional)
+  # image_digest_key: "image.digest" # (Optional)
+  # image_tag_key: null # (Optional), explicitly opt into an existing chart's version key without a supplied image.
+#
+# artifact:
+  # image: null # (Optional) Supply a digest reference to override the chart image.
+  # version: null # Only used when image_tag_key is explicitly configured and image not provided.
+  # destroy: false # (Optional) Set only for artifact-free planning in destroy mode.
