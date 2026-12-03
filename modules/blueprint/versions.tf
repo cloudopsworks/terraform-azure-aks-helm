@@ -11,11 +11,11 @@ terraform {
   required_providers {
     helm = {
       source  = "hashicorp/helm"
-      version = ">= 3.0, < 4.0"
+      version = "~> 3.1"
     }
     kubernetes = {
       source  = "hashicorp/kubernetes"
-      version = ">= 2.30, < 4.0"
+      version = "~> 3.5"
     }
   }
 }
